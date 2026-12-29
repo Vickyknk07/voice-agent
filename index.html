@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Voice Agent · Cloudflare</title>
+		<link rel="stylesheet" href="/src/client/style.css" />
+	</head>
+	<body>
+		<main class="app">
+			<header>
+				<h1>🎙️ Voice Agent</h1>
+				<p class="sub">Llama 3.3 on Workers AI · Durable Objects memory</p>
+			</header>
+
+			<section class="orb-wrap">
+				<button id="call" class="orb" aria-label="Start call">
+					<span id="orb-label">Tap to talk</span>
+				</button>
+				<div id="status" class="status">idle</div>
+			</section>
+
+			<section class="transcript" id="transcript" aria-live="polite"></section>
+
+			<form id="text-form" class="text-form">
+				<input
+					id="text-input"
+					type="text"
+					placeholder="…or type a message (text-only, no mic)"
+					autocomplete="off"
+				/>
+				<button type="submit">Send</button>
+			</form>
+		</main>
+
+		<script type="module" src="/src/client/main.js"></script>
+	</body>
+</html>
